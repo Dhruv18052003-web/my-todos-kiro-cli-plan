@@ -1,0 +1,16 @@
+services:
+  postgres-dev:
+    image: postgres:18
+    container_name: todo-dev
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: todo_dev
+    ports:
+      - "5435:5432"
+    volumes:
+      - postgres_dev_data:/var/lib/postgresql
+    restart: unless-stopped
+
+volumes:
+  postgres_dev_data:

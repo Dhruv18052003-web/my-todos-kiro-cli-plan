@@ -1,0 +1,151 @@
+================================================================================
+TODO APPLICATION - PROJECT DOCUMENTATION SUMMARY
+================================================================================
+Last Updated: 2026-01-27 17:14 IST
+Location: .project-docs/
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+CURRENT STATUS:
+- Backend: 100% Complete (10/10 tasks)
+- Frontend: 0% Complete (0/4 tasks)
+- Overall: 71% Complete (10/14 tasks)
+
+NEXT TASK:
+- Task 9: Frontend - Authentication UI
+
+TEST USER:
+- Email: test@example.com
+- Password: password123
+- User ID: 7d4b0fdb-5f0a-4cd0-b590-4bb176c52787
+
+BACKEND SERVER:
+- Port: 8000
+- Health: http://localhost:8000/api/health
+- Status: Running and production-ready
+- Logs: storage/api-logs/
+- Uploads: storage/uploads/
+
+DATABASE:
+- Container: bfd6639eafe88059f47afc3d66475ddbbec39ee9a0f29ff4fe7a47b5fece9e6c
+- Port: 5434
+- Database: todo_app
+- User: postgres
+- Password: 1234
+
+================================================================================
+DOCUMENTATION FILES
+================================================================================
+
+1. STATUS.md (8.2KB)
+   - Task completion tracking
+   - Environment details
+   - API endpoints
+   - Recent changes
+
+2. GUIDELINES.md (11KB)
+   - Implementation rules
+   - Code patterns
+   - Best practices
+   - Deployment checklist
+
+3. KNOWLEDGE.md (15KB)
+   - Technical decisions
+   - Common patterns
+   - Troubleshooting guide
+   - API examples
+
+4. README.md (2.3KB)
+   - Documentation overview
+   - Quick start guide
+
+================================================================================
+KEY FEATURES IMPLEMENTED
+================================================================================
+
+✅ JWT Authentication (access + refresh tokens)
+✅ Todo CRUD with authorization
+✅ Categories with filtering
+✅ File attachments (local + S3)
+✅ Advanced filtering (status, priority, category, search)
+✅ Comprehensive logging (API + error logs)
+✅ Rate limiting (100 req/s per IP)
+✅ CORS configuration
+✅ Graceful shutdown
+✅ Production-ready backend
+
+================================================================================
+COMMANDS REFERENCE
+================================================================================
+
+Start Backend:
+  cd backend && go run cmd/api/main.go
+
+Run Migrations:
+  make migrate-up
+
+Generate SQLc:
+  make sqlc-gen
+
+Build for Dev:
+  make backend-build-dev
+
+Build for Production:
+  make backend-build-prod
+
+Lint Backend:
+  cd backend && golangci-lint run
+
+Kill Port 8000:
+  lsof -ti:8000 | xargs kill -9
+
+Connect to DB:
+  docker exec -it bfd6639eafe8 psql -U postgres -d todo_app
+
+================================================================================
+ARCHITECTURE
+================================================================================
+
+Backend Structure:
+  cmd/api/              - Entry point
+  internal/domain/      - Business entities
+  internal/ports/       - Interfaces
+  internal/adapters/    - Implementations
+  internal/usecases/    - Business logic
+  db/migrations/        - SQL migrations
+  db/queries/           - SQLc queries
+
+Storage Structure:
+  storage/api-logs/     - Application logs
+  storage/uploads/      - File uploads
+
+Builds Structure:
+  builds/dev/           - Development builds
+  builds/sandbox/       - Sandbox builds
+  builds/demo/          - Demo builds
+  builds/prod/          - Production builds (optimized)
+
+Tech Stack:
+  Backend:  Go 1.21+, Gin, SQLc, pgx/v5, JWT
+  Frontend: React 18, TypeScript, Vite, Redux Toolkit
+  Database: PostgreSQL 18
+  Storage:  Local (dev), S3 (prod)
+
+================================================================================
+FOR AI ASSISTANT
+================================================================================
+
+When resuming work:
+1. Read STATUS.md - Check completed tasks
+2. Review GUIDELINES.md - Follow patterns
+3. Reference KNOWLEDGE.md - Look up details
+4. Update STATUS.md - Mark tasks complete
+
+Current Focus:
+- Frontend development (Tasks 9-12)
+- Start with authentication UI
+- Follow minimal code philosophy
+
+================================================================================

@@ -1,0 +1,52 @@
+# Backend
+backend/.env
+backend/tmp/
+backend/storage/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Storage (logs and uploads - keep structure, ignore content)
+storage/api-logs/*.log
+storage/uploads/*
+!storage/api-logs/.gitkeep
+!storage/uploads/.gitkeep
+
+# Builds (compiled binaries - keep scripts, ignore binaries)
+builds/dev/todo-api
+builds/sandbox/todo-api
+builds/demo/todo-api
+builds/prod/todo-api
+builds/dev/storage/
+builds/sandbox/storage/
+builds/demo/storage/
+builds/prod/storage/
+
+# Database
+postgres_data/
+*.db
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+todo-chat.md
